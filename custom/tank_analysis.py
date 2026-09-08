@@ -1,6 +1,6 @@
 """
 @cross-cutting
-@module tanks.tank_analysis
+@module tanks.custom.tank_analysis
 @tags @xc:bindings
 
 tank-1 box-model — nutrient CYCLING + harvestable YIELD + ecosystem

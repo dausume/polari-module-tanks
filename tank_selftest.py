@@ -3,7 +3,7 @@ Selftest — tank-1: tank ecosystem nutrient balance, harvest yield, and
 regulation suggestions (freshwater + saltwater).
 
 Run from polari-framework/:
-    python3 -m tanks.selftest_tank
+    python3 -m tanks.tank_selftest
 
 Covers: the balanced saltwater food forest self-regulates (net N/P in
 band, all required roles present); the fish-heavy system does NOT
@@ -16,7 +16,7 @@ honest refusals.
 
 from types import SimpleNamespace
 
-from tanks.tank_analysis import (
+from tanks.custom.tank_analysis import (
     harvest_yield, nutrient_balance, regulate_suggestions,
 )
 from tanks.tank_seed import (
